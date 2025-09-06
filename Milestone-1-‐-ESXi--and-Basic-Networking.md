@@ -3,4 +3,6 @@ You have been assigned your own physical server, located in a tiny data center i
 ## Installing ESXi
 
 1. Created bootable ESXi USB using RUFUS + ESXi ISO
-2. 
+2. Someone already installed ESXi on my server and didn't wipe it so I had to enter the boot menu, boot from my USB, and upgrade + overwrite the installation
+<img width="454" height="254" alt="{55C06A2F-565C-40ED-9E37-EAF1FD4B188D}" src="https://github.com/user-attachments/assets/7c3a8f85-64df-4645-b832-674b0fb79e36" />
+3. 

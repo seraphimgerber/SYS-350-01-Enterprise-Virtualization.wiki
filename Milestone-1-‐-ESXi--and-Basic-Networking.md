@@ -7,7 +7,9 @@ You have been assigned your own physical server, located in a tiny data center i
 <img width="454" height="254" alt="{55C06A2F-565C-40ED-9E37-EAF1FD4B188D}" src="https://github.com/user-attachments/assets/7c3a8f85-64df-4645-b832-674b0fb79e36" />
 
 3. It was booting from the wrong drive the whole time so I had to go into the Boot Menu and manually pick the drive I wanted to boot from
-4. Next, I configured the management network using my assigned IP + the assigned gateway for our network
-<img width="622" height="284" alt="{99596A25-BE5C-478E-A00C-B57FD5B5187A}" src="https://github.com/user-attachments/assets/07d5b454-1054-4209-87af-d8488646dd42" />
+4. Next, I configured the management network using my assigned IP + the assigned gateway for our network, configured DNS, then rebooted
+<img width="419" height="113" alt="{E5CDFD62-EDF4-43CD-9790-CCEC3426C6EA}" src="https://github.com/user-attachments/assets/19f15141-8806-4850-af5a-e29a8f0ffa04" />
+
+Now I'm able to log in via the IP I assigned.
 
 5. 

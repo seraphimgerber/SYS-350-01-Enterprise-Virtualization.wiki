@@ -12,4 +12,14 @@ You have been assigned your own physical server, located in a tiny data center i
 
 Now I'm able to log in via the IP I assigned.
 
-5. 
+5. Then I configured my datastores. I added a folder on datastore2 for ISOs and uploaded a pfsense and xubuntu ISO
+<img width="965" height="178" alt="{991BE631-C8E5-4DEA-9778-F01D359BA5EF}" src="https://github.com/user-attachments/assets/bc47b724-cca9-4c66-9c7b-bc2c9627a43d" />
+
+6. I made a new virtual switch, removed the uplink, and added a port group
+<img width="477" height="293" alt="{844BC30A-253D-481C-A81F-32FE8003E280}" src="https://github.com/user-attachments/assets/5abe1de3-ae6b-4c92-ae62-699a82119f63" />
+
+7. I set up the pfsense VM based on the given specs, powered it off, and disconnected the ISO and swapped the CD to host. Then, I configured the networking for it
+<img width="724" height="422" alt="{C43263A6-F48F-41F7-9E04-C4CB3BEA7785}" src="https://github.com/user-attachments/assets/8c1082c2-85bd-4f78-a097-dc2e497c85c1" />
+
+8. I set up the xubuntu mgmt box and configured networking
+9.

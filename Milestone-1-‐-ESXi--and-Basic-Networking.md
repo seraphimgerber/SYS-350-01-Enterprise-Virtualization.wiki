@@ -22,4 +22,5 @@ Now I'm able to log in via the IP I assigned.
 <img width="724" height="422" alt="{C43263A6-F48F-41F7-9E04-C4CB3BEA7785}" src="https://github.com/user-attachments/assets/8c1082c2-85bd-4f78-a097-dc2e497c85c1" />
 
 8. I set up the xubuntu mgmt box and configured networking
-9.
+9. Finished networking on the pfsense web interface, and now xubuntu can ping google!
+<img width="544" height="228" alt="{EFDBCAA4-E9B7-4281-AD7A-7D4B282ABCE8}" src="https://github.com/user-attachments/assets/5010aff8-c7be-4341-9449-adb65cf8d1cb" />

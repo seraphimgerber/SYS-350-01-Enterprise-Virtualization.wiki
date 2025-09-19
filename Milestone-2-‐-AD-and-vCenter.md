@@ -2,4 +2,8 @@ In Milestone 2, we are going to attempt to complete all of the typically slow ho
 
 ## Step 1: Add Server 19 and VCSA ISOs to DataStore 2
 
-1. Went to datastore browser in the ISO folder and up
+1. Uploaded two new ISOs (WinServer 2019 and VCSA) to the ISOs folder in datastore2
+
+## Step 2: Built DC1-350
+
+1. 

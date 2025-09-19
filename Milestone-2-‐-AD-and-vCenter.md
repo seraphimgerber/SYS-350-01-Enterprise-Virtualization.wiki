@@ -9,3 +9,16 @@ In Milestone 2, we are going to attempt to complete all of the typically slow ho
 <img width="465" height="201" alt="{6F84A073-B98C-477A-9206-C2773E2FAFD9}" src="https://github.com/user-attachments/assets/ca212c77-b98f-48c8-947b-3b721e585584" />
 
 5. Finished sysprepping and snapshotted the base 
+6. Configured all necessary networking
+<img width="343" height="286" alt="{A9CF0176-FE35-4169-B613-2EB05BB4EA83}" src="https://github.com/user-attachments/assets/e0eafe54-81d1-4122-b0af-0c4afbc1bab4" />
+
+7. Added ADDS/DNS using Server Manager > Add roles and features > Server Roles > Check Active Directory Domain Services and DNS Server > Install
+<img width="490" height="327" alt="{C29DFA8A-44AF-41E0-9D27-F0209CCEEDED}" src="https://github.com/user-attachments/assets/135deb46-a071-4ca4-bfd1-994982e95140" />
+
+8. Created a forest and promoted the server to a domain controller
+<img width="743" height="340" alt="{7A899DA8-4912-47FD-B94D-4CD8CB35CD53}" src="https://github.com/user-attachments/assets/21719afd-7cf1-46eb-8383-ee62bd10da93" />
+
+9. Created a seraphim-adm admin user from Server Manager > Active Directory Users and Computers > seraphim.local > Users > New > User, then added to Domain Admins and Enterprise Admins
+<img width="267" height="204" alt="{B9B0AE2C-E8FE-427B-9288-CBE43045E6CE}" src="https://github.com/user-attachments/assets/e852ef9b-d6c5-41b8-a558-5338fd572382" />
+
+10. 

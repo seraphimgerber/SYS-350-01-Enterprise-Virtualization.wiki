@@ -21,4 +21,4 @@ In Milestone 2, we are going to attempt to complete all of the typically slow ho
 9. Created a seraphim-adm admin user from Server Manager > Active Directory Users and Computers > seraphim.local > Users > New > User, then added to Domain Admins and Enterprise Admins
 <img width="267" height="204" alt="{B9B0AE2C-E8FE-427B-9288-CBE43045E6CE}" src="https://github.com/user-attachments/assets/e852ef9b-d6c5-41b8-a558-5338fd572382" />
 
-10. 
+10. Created A records and PTR records for the pfsense firewall, mgmt box, DC01, SuperX, and vCenter using the DNS Manager

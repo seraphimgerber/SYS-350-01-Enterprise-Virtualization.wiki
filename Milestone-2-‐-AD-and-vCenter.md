@@ -25,4 +25,8 @@ In Milestone 2, we are going to attempt to complete all of the typically slow ho
 
 ## vCenter Installation
 
-1. 
+1. Added vcenter.seraphim.local to DNS A records and /etc/hosts, verified with nslookup
+2. Synced up the ESXI host with the NTP server by going to Hosts > Manage > Time & Date > NTP Server > set to start/stop with hosts and pool.ntp.org
+3. Mounted VSCA ISO on MGMT01-5
+4. In MGMT01-5, went to /media/user/VMWare VCSA/vcsa-ui-installer/lin64/ and ran ./installer
+5. Went through all the necessary configuration settings as instructed

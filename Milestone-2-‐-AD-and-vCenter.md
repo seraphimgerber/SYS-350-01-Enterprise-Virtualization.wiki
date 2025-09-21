@@ -32,4 +32,11 @@ In Milestone 2, we are going to attempt to complete all of the typically slow ho
 5. Went through all the necessary configuration settings as instructed and waited for it to deploy
 <img width="925" height="206" alt="{61C33791-A4A0-49F7-A83E-095612DE38A6}" src="https://github.com/user-attachments/assets/c8dfc400-bc45-4b3d-84f7-ff0ebc2339e3" />
 
-6. 
+6. Accessed the vcenter management site and logged in to my root account
+<img width="570" height="306" alt="{7764D9D6-4832-4B3A-84C8-4C8A1947DFC4}" src="https://github.com/user-attachments/assets/1d1dc9cd-912e-48ca-bf1b-1b353f8faf31" />
+
+7. Followed the setup wizard with the given configurations
+<img width="811" height="484" alt="{7FF2C704-3C8F-4455-9A60-67158D44FFD9}" src="https://github.com/user-attachments/assets/5dd7ec28-37d1-446d-98f2-3be134a0f917" />
+
+8. Waited for deployment again
+<img width="878" height="188" alt="{443B1298-3B9C-4FA0-830A-20ACDA8D99E9}" src="https://github.com/user-attachments/assets/68346c82-db74-450f-a25f-8804379abc8e" />

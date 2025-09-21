@@ -29,4 +29,7 @@ In Milestone 2, we are going to attempt to complete all of the typically slow ho
 2. Synced up the ESXI host with the NTP server by going to Hosts > Manage > Time & Date > NTP Server > set to start/stop with hosts and pool.ntp.org
 3. Mounted VSCA ISO on MGMT01-5
 4. In MGMT01-5, went to /media/user/VMWare VCSA/vcsa-ui-installer/lin64/ and ran ./installer
-5. Went through all the necessary configuration settings as instructed
+5. Went through all the necessary configuration settings as instructed and waited for it to deploy
+<img width="925" height="206" alt="{61C33791-A4A0-49F7-A83E-095612DE38A6}" src="https://github.com/user-attachments/assets/c8dfc400-bc45-4b3d-84f7-ff0ebc2339e3" />
+
+6. 

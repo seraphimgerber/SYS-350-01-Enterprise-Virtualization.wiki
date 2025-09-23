@@ -15,3 +15,7 @@ The goal: Build out additional VMs and virtual networking to give our infrastruc
 
 1. Created the new VM using the ESXi interface, launched it and installed xubuntu
 2. 
+
+## Create Ubuntu Backup
+
+1. Created the new VM using the ESXi interface, launched it and installed xubuntu

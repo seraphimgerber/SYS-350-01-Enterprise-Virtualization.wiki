@@ -41,4 +41,10 @@ In Milestone 2, we are going to attempt to complete all of the typically slow ho
 8. Waited for deployment again
 <img width="878" height="188" alt="{443B1298-3B9C-4FA0-830A-20ACDA8D99E9}" src="https://github.com/user-attachments/assets/68346c82-db74-450f-a25f-8804379abc8e" />
 
+9. In vcenter.seraphim.local, logged in to administrator@vsphere.local and made a new datacenter called SYS350
+<img width="569" height="260" alt="{44CE87A6-9B2D-4859-A0B9-27FD2FDD8593}" src="https://github.com/user-attachments/assets/b978263b-9fdd-4db2-acec-15d2b7c70850" />
+
+10. Added Super5 as a host
+<img width="536" height="180" alt="{777883AD-8087-4074-9955-B5DB55C10EEC}" src="https://github.com/user-attachments/assets/3c148ba9-a19d-407d-bec7-d5fed449aed7" />
+
 

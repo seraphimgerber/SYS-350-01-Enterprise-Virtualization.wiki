@@ -8,4 +8,10 @@ The goal: Build out additional VMs and virtual networking to give our infrastruc
 2. Connected the two new adapters to the pfsense firewall VM
 <img width="823" height="194" alt="image" src="https://github.com/user-attachments/assets/e649538f-f53e-41f9-8bc6-34d9eb275f12" />
 
-3. 
+3. Assigned interfaces and IP addresses in pfsense
+<img width="536" height="113" alt="{9BDB632D-5A1E-48F4-885A-36D632319A02}" src="https://github.com/user-attachments/assets/f70a0a56-af9d-4500-bd44-3279fc98cbd1" />
+
+## Create web01
+
+1. Created the new VM using the ESXi interface, launched it and installed xubuntu
+2. 

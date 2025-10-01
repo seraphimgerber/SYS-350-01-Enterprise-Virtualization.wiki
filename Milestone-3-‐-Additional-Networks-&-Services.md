@@ -29,9 +29,12 @@ The goal: Build out additional VMs and virtual networking to give our infrastruc
 
 1. Created the new VM using the ESXi interface, launched it and installed xubuntu, then disconnected the ISO and changed to Host Device
 2. Configured network settings
-<img width="251" height="85" alt="image" src="https://github.com/user-attachments/assets/16593ce6-e41a-4a1c-9d6f-45a5524b12c8" />
+<img width="478" height="135" alt="image" src="https://github.com/user-attachments/assets/2fbb4285-3298-427d-93fd-50f9ba4d4aba" />
 
 3. Snapshotted the VM to save progress
+
+4. Also moved mgmt01 to the MGMT network
+<img width="381" height="129" alt="image" src="https://github.com/user-attachments/assets/7aacb53b-913a-48c2-9a9a-8d375eddb94c" />
 
 ## Configure Firewall Settings
 

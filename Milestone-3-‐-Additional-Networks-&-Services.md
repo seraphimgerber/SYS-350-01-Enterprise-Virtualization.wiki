@@ -43,7 +43,11 @@ Make sure that the block rules are above the allow rule or else it won't work
 3. Navigated to Firewall > Rules > WAN > Add and made a rule to allow HTTP to DMZ
 <img width="714" height="236" alt="image" src="https://github.com/user-attachments/assets/acb32c68-deaf-41aa-b167-8975c28be7de" />
 
-4. Applied all configurations and tested by trying to ping LAN, MGMT, and Internet from web01. LAN and MGMT should fail but Internet should succeed. From mgmt01, you should also be able to access the web01 site
+4. Applied all configurations and tested by trying to ping LAN, MGMT, and Internet from web01. LAN and MGMT should fail but Internet should succeed
+<img width="331" height="275" alt="image" src="https://github.com/user-attachments/assets/0a721dfb-f10a-402f-9167-85254a5f747b" />
+
+From mgmt01, you should also be able to access the web01 site
+<img width="500" height="262" alt="image" src="https://github.com/user-attachments/assets/2fb38abf-1276-432c-b21e-5cd78b5f4163" />
 
 ## Troubleshooting
 

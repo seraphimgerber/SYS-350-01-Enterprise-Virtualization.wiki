@@ -2,7 +2,7 @@ The goal: Build out additional VMs and virtual networking to give our infrastruc
 
 ## New Virtual Networks
 
-1. Added two new virtual switches, MGMT and DMZ, then added port groups
+1. Added two new virtual switches, MGMT and DMZ, by going to Networking > Virtual switches > Add standard virtual switch, and removing the uplink. Then added port groups in the same tab
 <img width="1234" height="255" alt="image" src="https://github.com/user-attachments/assets/f0f0c5e1-9455-4655-9133-1d476c470a2b" />
 
 2. Connected the two new adapters to the pfsense firewall VM
@@ -13,8 +13,14 @@ The goal: Build out additional VMs and virtual networking to give our infrastruc
 
 ## Create web01
 
-1. Created the new VM using the ESXi interface, launched it and installed xubuntu
-2. 
+1. Created the new VM using the ESXi interface, launched it and installed xubuntu, then disconnected the ISO and changed to Host Device
+2. Configured network settings
+<img width="330" height="112" alt="image" src="https://github.com/user-attachments/assets/90a2186c-ba54-4bda-963f-1233321b77b7" />
+
+3. On mgmt01, went to my pfsense address and logged in. Navigated to Firewall > Rules > OPT1 > Add and made a rule that allowed DMZ to internet. Also made an identical one on OPT2 for MGMT.
+<img width="722" height="139" alt="image" src="https://github.com/user-attachments/assets/6f900d2a-25cc-48bb-8012-2ec0ca08f6a8" />
+
+4. 
 
 ## Create Ubuntu Backup
 

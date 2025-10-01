@@ -53,6 +53,10 @@ Make sure that the block rules are above the allow rule or else it won't work
 From mgmt01, you should also be able to access the web01 site
 <img width="500" height="262" alt="image" src="https://github.com/user-attachments/assets/2fb38abf-1276-432c-b21e-5cd78b5f4163" />
 
+## Network Map
+
+<img width="958" height="849" alt="image" src="https://github.com/user-attachments/assets/5382119a-738a-4914-a42f-ccaa53841ae7" />
+
 ## Troubleshooting
 
 When I attached the new network adapters to the pfsense box, it shuffled the order of the interfaces in the menu, which made me lose Internet connection. Make sure that when you add the two new adapters, that you verify the MAC addresses match the interface you're assigning it to. 

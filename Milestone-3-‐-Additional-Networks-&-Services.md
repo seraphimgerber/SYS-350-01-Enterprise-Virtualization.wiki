@@ -20,7 +20,9 @@ The goal: Build out additional VMs and virtual networking to give our infrastruc
 3. On mgmt01, went to my pfsense address and logged in. Navigated to Firewall > Rules > OPT1 > Add and made a rule that allowed DMZ to internet. Also made an identical one on OPT2 for MGMT.
 <img width="722" height="139" alt="image" src="https://github.com/user-attachments/assets/6f900d2a-25cc-48bb-8012-2ec0ca08f6a8" />
 
-4. 
+4. Installed the Apache Web Server using *sudo apt update* then *sudo apt install apache2 -y*. Then edited */var/www/html/index.html* with the contents for my webpage. 
+<img width="324" height="131" alt="image" src="https://github.com/user-attachments/assets/08377027-98d1-41ce-9392-520a0ed518a5" />
+
 
 ## Create Ubuntu Backup
 

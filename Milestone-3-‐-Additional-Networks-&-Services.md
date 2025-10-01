@@ -38,6 +38,7 @@ The goal: Build out additional VMs and virtual networking to give our infrastruc
 1. On mgmt01, return to the pfsense address. We already gave our DMZ and MGMT networks access to the Internet, but there are still a couple of rules we will need to configure here. MGMT and LAN need to be able to access DMZ, but DMZ should not be able to access MGMT or LAN. We also need to allow web (80, 443) from anywhere into DMZ
 2. Navigated to Firewall > Rules > OPT1 > Add and added two new rules to block traffic from DMZ to LAN and the other to block traffic from DMZ to MGMT
 <img width="719" height="298" alt="image" src="https://github.com/user-attachments/assets/a273abf5-a140-4475-8528-dd317d81a091" />
+
 Make sure that the block rules are above the allow rule or else it won't work
 
 3. Navigated to Firewall > Rules > WAN > Add and made a rule to allow HTTP to DMZ

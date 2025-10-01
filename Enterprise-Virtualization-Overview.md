@@ -6,6 +6,7 @@ technologies can be leveraged for server consolidation and automation.
 
 ## Learning Objectives
 Upon completion of the course, students will be able to:
+
 ● Hypervisor installation
 
 ● Virtual networking

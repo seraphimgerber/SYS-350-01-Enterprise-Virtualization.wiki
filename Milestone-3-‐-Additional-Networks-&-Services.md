@@ -19,3 +19,7 @@ The goal: Build out additional VMs and virtual networking to give our infrastruc
 ## Create Ubuntu Backup
 
 1. Created the new VM using the ESXi interface, launched it and installed xubuntu
+
+## Troubleshooting
+
+When I attached the new network adapters to the pfsense box, it shuffled the order of the interfaces in the menu, which made me lose Internet connection. Make sure that when you add the two new adapters, that you verify the MAC addresses match the interface you're assigning it to. 

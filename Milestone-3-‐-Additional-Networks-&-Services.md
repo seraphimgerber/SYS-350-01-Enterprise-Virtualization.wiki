@@ -17,10 +17,10 @@ The goal: Build out additional VMs and virtual networking to give our infrastruc
 2. Configured network settings
 <img width="330" height="112" alt="image" src="https://github.com/user-attachments/assets/90a2186c-ba54-4bda-963f-1233321b77b7" />
 
-3. On mgmt01, went to my pfsense address and logged in. Navigated to Firewall > Rules > OPT1 > Add and made a rule that allowed DMZ to internet. Also made an identical one on OPT2 for MGMT.
+3. On mgmt01, went to my pfsense address and logged in. Navigated to Firewall > Rules > OPT1 > Add and made a rule that allowed DMZ to internet. Also made an identical one on OPT2 for MGMT
 <img width="722" height="139" alt="image" src="https://github.com/user-attachments/assets/6f900d2a-25cc-48bb-8012-2ec0ca08f6a8" />
 
-4. Installed the Apache Web Server using *sudo apt update* then *sudo apt install apache2 -y*. Then edited */var/www/html/index.html* with the contents for my webpage. 
+4. Installed the Apache Web Server using *sudo apt update* then *sudo apt install apache2 -y*. Then edited */var/www/html/index.html* with the contents for my webpage
 <img width="324" height="131" alt="image" src="https://github.com/user-attachments/assets/08377027-98d1-41ce-9392-520a0ed518a5" />
 
 5. Snapshotted the VM to save progress
@@ -37,11 +37,13 @@ The goal: Build out additional VMs and virtual networking to give our infrastruc
 
 1. On mgmt01, return to the pfsense address. We already gave our DMZ and MGMT networks access to the Internet, but there are still a couple of rules we will need to configure here. MGMT and LAN need to be able to access DMZ, but DMZ should not be able to access MGMT or LAN. We also need to allow web (80, 443) from anywhere into DMZ
 2. Navigated to Firewall > Rules > OPT1 > Add and added two new rules to block traffic from DMZ to LAN and the other to block traffic from DMZ to MGMT
-<img width="714" height="300" alt="image" src="https://github.com/user-attachments/assets/0efa3616-1696-4689-aaf1-3534e4274b99" />
+<img width="719" height="298" alt="image" src="https://github.com/user-attachments/assets/a273abf5-a140-4475-8528-dd317d81a091" />
+Make sure that the block rules are above the allow rule or else it won't work
 
 3. Navigated to Firewall > Rules > WAN > Add and made a rule to allow HTTP to DMZ
 <img width="714" height="236" alt="image" src="https://github.com/user-attachments/assets/acb32c68-deaf-41aa-b167-8975c28be7de" />
 
+4. Applied all configurations and tested by trying to ping LAN, MGMT, and Internet from web01. LAN and MGMT should fail but Internet should succeed. From mgmt01, you should also be able to access the web01 site
 
 ## Troubleshooting
 

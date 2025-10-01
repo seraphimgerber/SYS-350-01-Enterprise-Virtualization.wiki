@@ -23,10 +23,25 @@ The goal: Build out additional VMs and virtual networking to give our infrastruc
 4. Installed the Apache Web Server using *sudo apt update* then *sudo apt install apache2 -y*. Then edited */var/www/html/index.html* with the contents for my webpage. 
 <img width="324" height="131" alt="image" src="https://github.com/user-attachments/assets/08377027-98d1-41ce-9392-520a0ed518a5" />
 
+5. Snapshotted the VM to save progress
 
 ## Create Ubuntu Backup
 
-1. Created the new VM using the ESXi interface, launched it and installed xubuntu
+1. Created the new VM using the ESXi interface, launched it and installed xubuntu, then disconnected the ISO and changed to Host Device
+2. Configured network settings
+<img width="251" height="85" alt="image" src="https://github.com/user-attachments/assets/16593ce6-e41a-4a1c-9d6f-45a5524b12c8" />
+
+3. Snapshotted the VM to save progress
+
+## Configure Firewall Settings
+
+1. On mgmt01, return to the pfsense address. We already gave our DMZ and MGMT networks access to the Internet, but there are still a couple of rules we will need to configure here. MGMT and LAN need to be able to access DMZ, but DMZ should not be able to access MGMT or LAN. We also need to allow web (80, 443) from anywhere into DMZ
+2. Navigated to Firewall > Rules > OPT1 > Add and added two new rules to block traffic from DMZ to LAN and the other to block traffic from DMZ to MGMT
+<img width="714" height="300" alt="image" src="https://github.com/user-attachments/assets/0efa3616-1696-4689-aaf1-3534e4274b99" />
+
+3. Navigated to Firewall > Rules > WAN > Add and made a rule to allow HTTP to DMZ
+<img width="714" height="236" alt="image" src="https://github.com/user-attachments/assets/acb32c68-deaf-41aa-b167-8975c28be7de" />
+
 
 ## Troubleshooting
 

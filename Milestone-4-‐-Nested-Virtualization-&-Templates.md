@@ -13,6 +13,16 @@ This week we will be working with virtual templates in the form of an OVA file t
     * nested2 :10.0.17.30
     * nested3: 10.0.17.40
 
+<img width="905" height="321" alt="image" src="https://github.com/user-attachments/assets/47d4208b-7222-45d6-82e2-89c9074e0e80" />
 
+### Step 2: ESXi Auto-Start
+
+1. In the ESXi Host Client, under Host > Manage > Autostart, I enabled pf, mgmt01, ad and vCenter (in that order)
+
+<img width="558" height="379" alt="image" src="https://github.com/user-attachments/assets/ca039ed9-f49a-4295-a17d-02f522df74f7" />
+
+### Step 3: 3 ESXi Virtual Appliances
+
+1. 
 
 ## Part 2: Templates

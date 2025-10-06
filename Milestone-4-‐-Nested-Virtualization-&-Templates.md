@@ -24,6 +24,13 @@ This week we will be working with virtual templates in the form of an OVA file t
 ### Step 3: 3 ESXi Virtual Appliances
 
 1. Downloaded the nested OVA template file from the Cyber-Share X drive
-2. Uploaded the file to datastore2-super5, accessed the ESXi server from mgmt01 and installed it from there, then
+2. Uploaded the file to datastore2-super5, accessed the ESXi server from mgmt01 and installed it from there
+3. Still in mgmt01, navigated to vcenter.seraphim.local, logged into Administrator account, navigated to SYS350 > Deploy OVF Template and selected the nested OVA template file
+<img width="435" height="256" alt="{7AB9063D-2A99-4AC3-9037-A3A48B5C2349}" src="https://github.com/user-attachments/assets/af681952-befd-4787-b020-3bed8d99ca12" />
+
+4. Followed the given configurations for customizing the template
+<img width="542" height="373" alt="{FF0EA6EC-92BE-433B-A883-F5C8246D5D91}" src="https://github.com/user-attachments/assets/cf3bcce2-dcee-4c6b-80fc-7b738c3261ac" />
+
+5. Repeated two more times to create nested2 and nested3
 
 ## Part 2: Templates

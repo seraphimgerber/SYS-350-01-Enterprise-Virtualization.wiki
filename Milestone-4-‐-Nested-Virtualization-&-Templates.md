@@ -23,6 +23,7 @@ This week we will be working with virtual templates in the form of an OVA file t
 
 ### Step 3: 3 ESXi Virtual Appliances
 
-1. 
+1. Downloaded the nested OVA template file from the Cyber-Share X drive
+2. Uploaded the file to datastore2-super5, accessed the ESXi server from mgmt01 and installed it from there, then
 
 ## Part 2: Templates

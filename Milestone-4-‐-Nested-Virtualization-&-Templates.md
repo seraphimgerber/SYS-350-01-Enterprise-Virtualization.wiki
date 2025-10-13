@@ -34,3 +34,9 @@ This week we will be working with virtual templates in the form of an OVA file t
 5. Repeated two more times to create nested2 and nested3
 
 ## Part 2: Templates
+
+## Troubleshooting
+
+My vcenter box was up but couldn't connect. I logged in to the box and enabled Bash and SSH for troubleshooting. Then, I had to launch a remote console and use Alt + F1 to start the services again.
+<img width="797" height="555" alt="image" src="https://github.com/user-attachments/assets/333a3127-612c-4c2e-bf0b-24e62a2fa4cc" />
+

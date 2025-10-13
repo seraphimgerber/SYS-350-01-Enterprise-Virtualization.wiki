@@ -33,6 +33,11 @@ This week we will be working with virtual templates in the form of an OVA file t
 
 5. Repeated two more times to create nested2 and nested3
 
+6. Powered on nested1, nested2, and nested3
+
+7. Updated the vSwitch settings for 350-Internal
+<img width="586" height="164" alt="image" src="https://github.com/user-attachments/assets/a2447f77-3a10-456b-bc1a-ee1054951e0b" />
+
 ## Part 2: Templates
 
 ## Troubleshooting

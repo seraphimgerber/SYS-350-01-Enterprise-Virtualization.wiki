@@ -40,6 +40,20 @@ This week we will be working with virtual templates in the form of an OVA file t
 
 ## Part 2: Templates
 
+### Step 1: Configure DHCP on 350-Internal Network
+
+1. In DC01 Server Manager > Add Roles and Features > Add DHCP
+<img width="210" height="82" alt="image" src="https://github.com/user-attachments/assets/19be8bfa-d8e6-4f26-9590-8041d0e701ac" />
+
+2. Opened DHCP Manager and configured a new scope
+<img width="393" height="141" alt="image" src="https://github.com/user-attachments/assets/be3e1511-11d1-4d91-9f97-d50ada54318f" />
+
+<img width="499" height="131" alt="image" src="https://github.com/user-attachments/assets/f418675f-c294-4ccf-bfa3-82b501187090" />
+
+### Step 2: New VM for Templating
+
+1. 
+
 ## Troubleshooting
 
 My vcenter box was up but couldn't connect. I logged in to the box and enabled Bash and SSH for troubleshooting. Then, I had to launch a remote console and use Alt + F1 to start the services again.

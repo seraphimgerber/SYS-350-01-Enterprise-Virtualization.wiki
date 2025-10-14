@@ -52,7 +52,8 @@ This week we will be working with virtual templates in the form of an OVA file t
 
 ### Step 2: New VM for Templating
 
-1. 
+1. Went through the creation process for an xubuntu machine (same as before)
+
 
 ## Troubleshooting
 

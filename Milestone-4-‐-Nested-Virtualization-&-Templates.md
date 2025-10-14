@@ -74,6 +74,8 @@ This week we will be working with virtual templates in the form of an OVA file t
 <img width="387" height="272" alt="image" src="https://github.com/user-attachments/assets/f48b89b3-169a-4106-b872-98d5f42d59e2" />
 
 2. Repeated Step 3 and 4 using Rocky Linux
+<img width="382" height="110" alt="image" src="https://github.com/user-attachments/assets/b8661cab-03fc-49d9-b7af-db25d449c4fd" />
+
 
 ## Troubleshooting
 

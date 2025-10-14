@@ -55,6 +55,14 @@ This week we will be working with virtual templates in the form of an OVA file t
 
 1. Went through the creation process for an xubuntu machine (same as before)
 
+2. Created a deployer used and installed open-vm-tools
+<img width="687" height="275" alt="image" src="https://github.com/user-attachments/assets/2ae345a8-1ffd-4e61-9366-501bd7e9f285" />
+
+3. Powered off the box and created a base snapshot
+
+### Step 3: Converting VM to Template
+
+1. 
 
 ## Troubleshooting
 

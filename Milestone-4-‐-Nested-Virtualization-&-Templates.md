@@ -62,7 +62,15 @@ This week we will be working with virtual templates in the form of an OVA file t
 
 ### Step 3: Converting VM to Template
 
-1. 
+1. In vCenter, I converted it to a template by right-clicking the box
+<img width="497" height="68" alt="image" src="https://github.com/user-attachments/assets/b486aaad-12c4-4933-88cf-7ef3f332b798" />
+
+2. In the menu, selected Policies and Profiles > VM Customization Specifications and created one called Ubuntu Specification
+<img width="773" height="151" alt="image" src="https://github.com/user-attachments/assets/59a13ff5-94bf-4129-8806-c3024db57f18" />
+
+### Step 4: Make New VM from Template
+
+1. Created a VM called Ubuntu-01-seraphim using the Ubuntu Specification
 
 ## Troubleshooting
 

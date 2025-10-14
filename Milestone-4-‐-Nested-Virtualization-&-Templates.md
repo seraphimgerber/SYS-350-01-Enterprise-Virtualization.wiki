@@ -48,7 +48,8 @@ This week we will be working with virtual templates in the form of an OVA file t
 2. Opened DHCP Manager and configured a new scope
 <img width="393" height="141" alt="image" src="https://github.com/user-attachments/assets/be3e1511-11d1-4d91-9f97-d50ada54318f" />
 
-<img width="499" height="131" alt="image" src="https://github.com/user-attachments/assets/f418675f-c294-4ccf-bfa3-82b501187090" />
+<img width="543" height="149" alt="image" src="https://github.com/user-attachments/assets/28eca3ea-b3c5-4070-99d3-30ed5ef396ed" />
+
 
 ### Step 2: New VM for Templating
 

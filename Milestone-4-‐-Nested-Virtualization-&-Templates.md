@@ -71,6 +71,9 @@ This week we will be working with virtual templates in the form of an OVA file t
 ### Step 4: Make New VM from Template
 
 1. Created a VM called Ubuntu-01-seraphim using the Ubuntu Specification
+<img width="387" height="272" alt="image" src="https://github.com/user-attachments/assets/f48b89b3-169a-4106-b872-98d5f42d59e2" />
+
+2. Repeated Step 3 and 4 using Rocky Linux
 
 ## Troubleshooting
 

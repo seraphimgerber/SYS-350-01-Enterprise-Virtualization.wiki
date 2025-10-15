@@ -6,3 +6,5 @@ Any systems administration activity that is characterized by a good deal of poin
 <img width="444" height="329" alt="{EE9B61D7-4D52-4AF7-9DD6-350DFAE35B48}" src="https://github.com/user-attachments/assets/4d14f0ea-3c56-491b-bcae-041786fb5565" />
 
 2. Installed git using "sudo apt install git -y" then added my repo using git clone
+
+3. Used the code from the video to do the first interactive session

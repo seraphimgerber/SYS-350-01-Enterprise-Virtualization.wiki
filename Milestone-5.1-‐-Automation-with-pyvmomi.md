@@ -8,3 +8,5 @@ Any systems administration activity that is characterized by a good deal of poin
 2. Installed git using "sudo apt install git -y" then added my repo using git clone
 
 3. Used the code from the video to do the first interactive session
+
+4. Used sources to write menu script that contained the required deliverables

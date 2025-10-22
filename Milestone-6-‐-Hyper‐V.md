@@ -1,2 +1,9 @@
 This week we will wipe our ESXi Host and install Windows Server 2019 (GUI) in its place.  You can run HyperV on Server Core but you still need another Windows Host to manage it.  We will therefore use the Desktop Experience. One of the major challenges will be to get the enormous ISO image deployed to our superX server. A USB thumb drive makes the most sense.
 
+## Part 1: Wiping ESXi and installing Windows Server 2019
+
+Step 1: Made a bootable USB with Rufus using the ISO from our Cyber-Share drive
+
+<img width="456" height="581" alt="{E6048DF0-D2F6-4C0E-9D79-157280B50CC3}" src="https://github.com/user-attachments/assets/9785669c-ebd1-446a-9821-52fa501dc418" />
+
+Step 2:

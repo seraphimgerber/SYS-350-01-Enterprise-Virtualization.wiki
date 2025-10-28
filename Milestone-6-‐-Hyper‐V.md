@@ -6,4 +6,6 @@ Step 1: Made a bootable USB with Rufus using the ISO from our Cyber-Share drive
 
 <img width="456" height="581" alt="{E6048DF0-D2F6-4C0E-9D79-157280B50CC3}" src="https://github.com/user-attachments/assets/9785669c-ebd1-446a-9821-52fa501dc418" />
 
-Step 2:
+Step 2: Plugged into the server, booted from the USB, and installed
+
+Step 3: 

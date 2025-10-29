@@ -33,3 +33,7 @@ Step 7: Installed WAC
 Step 8: Went to the browser
 
 <img width="845" height="352" alt="{E11481E1-4424-4ADF-9D34-AE26D52BAE5A}" src="https://github.com/user-attachments/assets/3d5adacd-e9ce-43ad-a84c-94adf746a13a" />
+
+Step 9: Made and installed a pfsense VM
+
+<img width="813" height="596" alt="image" src="https://github.com/user-attachments/assets/3d44edbe-95d1-4adb-ade0-886d9ee062e2" />

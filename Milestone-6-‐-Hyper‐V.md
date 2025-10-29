@@ -30,4 +30,6 @@ Step 7: Installed WAC
 
 <img width="681" height="564" alt="{EE0777CE-0B2E-4EBD-BF21-1BD604B60838}" src="https://github.com/user-attachments/assets/d8191915-b6d7-4789-85f8-5438f16734a2" />
 
-Step 8: 
+Step 8: Went to the browser
+
+<img width="845" height="352" alt="{E11481E1-4424-4ADF-9D34-AE26D52BAE5A}" src="https://github.com/user-attachments/assets/3d5adacd-e9ce-43ad-a84c-94adf746a13a" />

@@ -18,4 +18,16 @@ Step 4: Installed HyperV using default configurations
 
 <img width="489" height="302" alt="image" src="https://github.com/user-attachments/assets/6060d696-b3c9-4b26-bb47-a6a9bcc0f8f1" />
 
-Step 5: 
+Step 5: Configured two virtual switches 
+
+<img width="704" height="415" alt="{303B5105-A5BB-4F2C-AE94-46ED38226315}" src="https://github.com/user-attachments/assets/b31fee98-a614-4845-99a7-b050e77c0eea" />
+
+Step 6: Installed Chrome using Powershell
+
+<img width="835" height="499" alt="{2A8304A8-C046-484E-AEA6-DB665CC5A1D0}" src="https://github.com/user-attachments/assets/00b89405-3fdc-4781-99f7-f066c124bba4" />
+
+Step 7: Installed WAC
+
+<img width="681" height="564" alt="{EE0777CE-0B2E-4EBD-BF21-1BD604B60838}" src="https://github.com/user-attachments/assets/d8191915-b6d7-4789-85f8-5438f16734a2" />
+
+Step 8: 

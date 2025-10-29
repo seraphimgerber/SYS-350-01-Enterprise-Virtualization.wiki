@@ -12,4 +12,8 @@ Step 3: Configured a static IP address
 
 <img width="368" height="267" alt="image" src="https://github.com/user-attachments/assets/0d504ec5-1e38-4891-a596-9b12be9f4739" />
 
-Step 4: 
+Step 4: Installed HyperV using default configurations
+
+<img width="489" height="302" alt="image" src="https://github.com/user-attachments/assets/6060d696-b3c9-4b26-bb47-a6a9bcc0f8f1" />
+
+Step 5: 

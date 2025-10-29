@@ -6,7 +6,9 @@ Step 1: Made a bootable USB with Rufus using the ISO from our Cyber-Share drive
 
 <img width="456" height="581" alt="{E6048DF0-D2F6-4C0E-9D79-157280B50CC3}" src="https://github.com/user-attachments/assets/9785669c-ebd1-446a-9821-52fa501dc418" />
 
-Step 2: Plugged into the server, booted from the USB, and installed
+Step 2: Plugged into the server, booted from the USB, formatted the drive, then installed
+
+<img width="619" height="358" alt="{C75B758D-AD7D-4AFB-A285-F7919669F49C}" src="https://github.com/user-attachments/assets/9172f08c-c530-4b55-8488-288fbb26fcc3" />
 
 Step 3: Configured a static IP address
 

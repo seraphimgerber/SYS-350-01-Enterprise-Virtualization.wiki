@@ -42,4 +42,4 @@ Step 10: Configured the pfsense firewall with proper IPs
 
 <img width="633" height="290" alt="image" src="https://github.com/user-attachments/assets/ca9a34a2-cede-41bd-89d7-d0b17fd6abc0" />
 
-Step 11: 
+Step 11: Imported the Windows 11 VM and hit a quick ipconfig /release and /renew to get the IP

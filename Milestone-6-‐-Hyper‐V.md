@@ -37,3 +37,9 @@ Step 8: Went to the browser
 Step 9: Made and installed a pfsense VM
 
 <img width="813" height="596" alt="image" src="https://github.com/user-attachments/assets/3d44edbe-95d1-4adb-ade0-886d9ee062e2" />
+
+Step 10: Configured the pfsense firewall with proper IPs
+
+<img width="633" height="290" alt="image" src="https://github.com/user-attachments/assets/ca9a34a2-cede-41bd-89d7-d0b17fd6abc0" />
+
+Step 11: 

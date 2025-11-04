@@ -36,7 +36,11 @@ Switch Network:
 
 Get-VMNetworkAdapter -VMName "VMName" | Connect-VMNetworkAdapter -SwitchName "AdapterName"
 
-Step 6: 
+Step 6: I used windows 11 for the next base VM. Found the vhdx and made it read-only.
+
+<img width="555" height="547" alt="{5697BEC4-DD10-48B5-AA9A-2FF2409847B0}" src="https://github.com/user-attachments/assets/b2b99916-1f2b-44f6-9b24-2a36c7dea5ce" />
+
+Step 7: Wrote a script to automate the creation of a Linked Clone of the OS base image
 
 Reflection:
 I thought Powershell was much better than Python since I have more experience with it, plus we aren't going through any interfaces. Though, I definitely prefer vCenter to HyperV.

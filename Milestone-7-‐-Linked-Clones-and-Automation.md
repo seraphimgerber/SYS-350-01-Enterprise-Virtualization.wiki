@@ -21,13 +21,21 @@ Step 4: Also made sonofubuntu through Hyper-V manager
 Step 5: Used "Get-Command -Module hyper-v | Out-GridView" to see the commands needed for the deliverables:
 
 Stop VM:
+
 Stop-VM -Name "VMName"
 
 Start VM:
+
 Start-VM -Name "VMName"
 
 Take Snapshot:
+
 Checkpoint-VM -Name "VMName" -SnapshotName "SnapshotName"
 
 Switch Network:
+
 Get-VMNetworkAdapter -VMName "VMName" | Connect-VMNetworkAdapter -SwitchName "AdapterName"
+
+Step 6: 
+
+Reflection:

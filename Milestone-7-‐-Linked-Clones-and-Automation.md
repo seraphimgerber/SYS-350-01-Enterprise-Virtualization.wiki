@@ -39,3 +39,4 @@ Get-VMNetworkAdapter -VMName "VMName" | Connect-VMNetworkAdapter -SwitchName "Ad
 Step 6: 
 
 Reflection:
+I thought Powershell was much better than Python since I have more experience with it, plus we aren't going through any interfaces. Though, I definitely prefer vCenter to HyperV.

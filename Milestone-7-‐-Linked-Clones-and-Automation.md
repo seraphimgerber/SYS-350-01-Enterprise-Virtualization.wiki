@@ -2,4 +2,32 @@ Linked Clones are exceptionally handy when fast deploys are needed and when a go
 
 ## Part 1: Parent Disk 
 
-Step 1: Downloaded an Ubuntu ISO and uploaded it to the storage, made the Ubuntu VM for it with the required specifications
+Step 1: Downloaded an Ubuntu ISO and uploaded it to the storage, made the Ubuntu VM for it with the required specifications. I had to give it 10 GB of RAM in order for it to boot without taking forever
+
+<img width="710" height="584" alt="{55620FED-C8AB-489E-AEA5-73C0101ACECC}" src="https://github.com/user-attachments/assets/3b5fdcad-4891-4335-ae2c-ac8f07cb8dfc" />
+
+Step 2: Uploaded the script on the Ubuntu box, made it executable, ran it, then took a checkpoint, also made the virtual hard disk file read-only
+
+<img width="353" height="128" alt="{38A9BF4A-8A70-4E36-BB8A-A982F174D49F}" src="https://github.com/user-attachments/assets/89427963-b65f-4126-b346-e12375957cd1" />
+
+Step 3: Through the Hyper-V manager, made the sonofubuntu.vhdx
+
+<img width="684" height="213" alt="{4954C167-CBD8-4929-A3E3-1E0879A36D2F}" src="https://github.com/user-attachments/assets/99f4adec-4338-407a-836c-970dae7757bc" />
+
+Step 4: Also made sonofubuntu through Hyper-V manager
+
+<img width="691" height="193" alt="{697C43F9-69BE-4E36-852C-004ACC36EB81}" src="https://github.com/user-attachments/assets/eb2cb348-3294-4335-bdce-b354b3ccc505" />
+
+Step 5: Used "Get-Command -Module hyper-v | Out-GridView" to see the commands needed for the deliverables:
+
+Stop VM:
+Stop-VM -Name "VMName"
+
+Start VM:
+Start-VM -Name "VMName"
+
+Take Snapshot:
+Checkpoint-VM -Name "VMName" -SnapshotName "SnapshotName"
+
+Switch Network:
+Get-VMNetworkAdapter -VMName "VMName" | Connect-VMNetworkAdapter -SwitchName "AdapterName"

@@ -8,4 +8,8 @@ Step 1: Made a bootable USB using Rufus, I used the ubuntu-25.10.desktop-amd64.i
 
 Step 2: Plugged in to my server, logged in to Super, connected to IPMI and launched iKVM
 
-Step 3: 
+Step 3: Hit a quick reboot, entered boot manager, and booted from the USB
+
+<img width="428" height="289" alt="{E9B7AAF9-28FE-43FD-94C6-631C815FF1C3}" src="https://github.com/user-attachments/assets/dda27b03-8d08-4cd8-94f9-761cdbe056ac" />
+
+Step 4: Went through the process to install Ubuntu

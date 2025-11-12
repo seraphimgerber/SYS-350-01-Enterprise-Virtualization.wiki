@@ -12,4 +12,10 @@ Step 3: Hit a quick reboot, entered boot manager, and booted from the USB
 
 <img width="428" height="289" alt="{E9B7AAF9-28FE-43FD-94C6-631C815FF1C3}" src="https://github.com/user-attachments/assets/dda27b03-8d08-4cd8-94f9-761cdbe056ac" />
 
-Step 4: Went through the process to install Ubuntu
+Step 4: Went through the process to install Ubuntu, used default settings for everything except connecting to Wifi 
+
+<img width="531" height="367" alt="{40BB8CFE-59ED-41F7-B1DD-560F4213B412}" src="https://github.com/user-attachments/assets/a8afac66-e6cd-4270-bf30-cf2fe16c623b" />
+
+<img width="535" height="214" alt="{CDFBB40A-9D0B-4831-87DE-7A9C831C59AF}" src="https://github.com/user-attachments/assets/0e796cdc-391d-4d6f-9065-c361853fa692" />
+
+Step 5: 

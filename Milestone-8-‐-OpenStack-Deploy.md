@@ -18,4 +18,8 @@ Step 4: Went through the process to install Ubuntu, used default settings for ev
 
 <img width="545" height="225" alt="{786CBDB1-7590-471C-9CB1-DC2FE11208CC}" src="https://github.com/user-attachments/assets/150017c3-a292-44cc-b012-720d4f10d76b" />
 
-Step 5: 
+Step 5: Configured IP address and other information using nmtui
+
+<img width="651" height="126" alt="{5F63C834-720C-4A36-9F8D-57D23F7E8A52}" src="https://github.com/user-attachments/assets/9c2d4105-e7ee-4cff-a928-5916c24e13ad" />
+
+Step 6:

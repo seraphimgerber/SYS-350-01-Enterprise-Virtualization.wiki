@@ -16,6 +16,6 @@ Step 4: Went through the process to install Ubuntu, used default settings for ev
 
 <img width="531" height="367" alt="{40BB8CFE-59ED-41F7-B1DD-560F4213B412}" src="https://github.com/user-attachments/assets/a8afac66-e6cd-4270-bf30-cf2fe16c623b" />
 
-<img width="535" height="214" alt="{CDFBB40A-9D0B-4831-87DE-7A9C831C59AF}" src="https://github.com/user-attachments/assets/0e796cdc-391d-4d6f-9065-c361853fa692" />
+<img width="545" height="225" alt="{786CBDB1-7590-471C-9CB1-DC2FE11208CC}" src="https://github.com/user-attachments/assets/150017c3-a292-44cc-b012-720d4f10d76b" />
 
 Step 5: 

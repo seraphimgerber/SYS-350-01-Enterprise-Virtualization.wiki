@@ -35,3 +35,18 @@ Step 8: Deleted other network interfaces using nmtui
 <img width="300" height="361" alt="image" src="https://github.com/user-attachments/assets/9bcaff53-f1d5-46fb-900d-1c68755f1a51" />
 
 Step 9: Installed openstack following the tutorial
+
+<img width="608" height="72" alt="image" src="https://github.com/user-attachments/assets/c2ee9848-6b73-4afc-8c13-e196ab023ef7" />
+
+For the sunbeam to work I had to restart, run sudo apt update and sudo apt install python3-distutils-extra, then lsblk to see the empty disk and sudo microceph disk add /dev/sdb then run sunbeam cluster bootstrap --accept-defaults --role control,compute,storage and it should work
+
+<img width="813" height="114" alt="image" src="https://github.com/user-attachments/assets/860bd9b6-c3dc-4c12-ac27-c782e2f6477f" />
+
+Step 10: Logged in to the dashboard after getting the creds 
+
+Step 11: To launch an instance, select the instances tab and go through the setup
+
+Step 12: Launched another instance through the console following the instructions with the commands
+
+<img width="813" height="107" alt="image" src="https://github.com/user-attachments/assets/eddec019-6b77-4dd6-a7ac-ff8a7d56fe37" />
+

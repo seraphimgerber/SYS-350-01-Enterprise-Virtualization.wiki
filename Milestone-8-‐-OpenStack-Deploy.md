@@ -22,4 +22,8 @@ Step 5: Configured IP address and other information using nmtui
 
 <img width="651" height="126" alt="{5F63C834-720C-4A36-9F8D-57D23F7E8A52}" src="https://github.com/user-attachments/assets/9c2d4105-e7ee-4cff-a928-5916c24e13ad" />
 
-Step 6:
+Step 6: Installed xrdp and logged in
+
+<img width="665" height="512" alt="{7C4BA314-6953-4CDE-AB85-B11DFA1B183F}" src="https://github.com/user-attachments/assets/f84cba43-b069-4daa-876b-f0a859dc2910" />
+
+Step 7: 

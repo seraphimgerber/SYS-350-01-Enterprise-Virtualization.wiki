@@ -26,4 +26,12 @@ Step 6: Installed xrdp and logged in
 
 <img width="665" height="512" alt="{7C4BA314-6953-4CDE-AB85-B11DFA1B183F}" src="https://github.com/user-attachments/assets/f84cba43-b069-4daa-876b-f0a859dc2910" />
 
-Step 7: 
+Step 7: Added passwordless sudo
+
+<img width="644" height="444" alt="image" src="https://github.com/user-attachments/assets/893a98f6-e4be-470b-867a-93742044012e" />
+
+Step 8: Deleted other network interfaces using nmtui
+
+<img width="300" height="361" alt="image" src="https://github.com/user-attachments/assets/9bcaff53-f1d5-46fb-900d-1c68755f1a51" />
+
+Step 9: Installed openstack following the tutorial

@@ -36,4 +36,4 @@
 
 ### Module 9 
 
-[Milestone 9 - Server Decommission]( )
+[Milestone 9 - Server Decommission](https://github.com/seraphimgerber/SYS-350-01-Enterprise-Virtualization/wiki/Milestone-9-%E2%80%90-Server-Decommission)
